@@ -1,0 +1,34 @@
+TE:
+  EPOCH: 10
+  SEGMENT: [1700,20]
+  GUIYI: '1'
+  DATANAME: ['1','2','tif']
+Lss:
+  EPOCH: 10
+  SEGMENT: [2000,25]
+  GUIYI: '1'
+  DATANAME: ['2','1','png']
+SG:
+  EPOCH: 10
+  SEGMENT: [900,25]
+  GUIYI: 'stad'
+  DATANAME: ['1','2','png']
+UK:
+  EPOCH: 23
+  SEGMENT: [2500,20]
+  GUIYI: '1'
+  DATANAME: ['2','1','png']
+UK2:
+  EPOCH: 25
+  SEGMENT: [2000,20]
+  GUIYI: '1'
+  DATANAME: ['2','1','png']
+FR:
+  EPOCH: 30
+  SEGMENT: [1100,15]
+  GUIYI: 'stad'
+  DATANAME: ['1','2','png']
+k: 9
+alpha: 1
+beta: 1
+adj_graph: True
